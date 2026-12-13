@@ -1,7 +1,9 @@
 ## Hi!! Welcome to my repository!
-I'm Jolie, a Computer Science student at the University of Toronto.
+I'm Jolie, a Computer Science + Statistics student at the University of Toronto. I try finding passion in building interesting and fun projects ranging from web applications to ML-related models. Currently I'm a UTMIST research developer designing a benchmark pipeline to determine the current best models for curb metric analysis and urban planning. If you'd like to work on a project with me, feel free to reach out to my email, joliezhu34@gmail.com :)
 
-I try finding passion in building fun projects (ranging from web applications to ML models). 
+My most recent projects (PLEASE check them out, we worked really hard on them :P):
+- Deepfake Detector - a benchmark study on 5 classical machine learning/deep learning models + painful training times
+- An Exploration of the Basics of Error-Correcting Codes - a mathematical survey on code theory, with a bunch of linear algebra + proofs
 
 ## 💻 Languages
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -27,9 +29,6 @@ I try finding passion in building fun projects (ranging from web applications to
 ![NPM](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
 ![NumPy](https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-
-## 📫 Contact
-joliezhu34@gmail.com :)
 
 <!--
 **JolieeZhuu/JolieeZhuu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
